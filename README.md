@@ -1,0 +1,3 @@
+
+create smart contract with foundry
+...
